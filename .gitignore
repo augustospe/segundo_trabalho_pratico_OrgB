@@ -1,0 +1,10 @@
+# Saídas de simulação (grandes e regeneráveis com scripts/run_all.sh)
+sim_out/
+m5out/
+*.o
+# Binários compilados
+benchmarks/fft
+benchmarks/insertion
+# Python
+__pycache__/
+*.pyc
